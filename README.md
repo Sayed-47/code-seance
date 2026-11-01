@@ -6,6 +6,10 @@ Paste JavaScript, TypeScript, Python, Go, or Rust. Summon an explanation of what
 
 The package includes a real-inference walkthrough in `docs/demo.mp4` and a DEV submission draft in `docs/DEV_SUBMISSION.md`.
 
+![Code Séance showing a local AI explanation of a Go bounds error](docs/demo-still.png)
+
+[Watch the 57-second local inference demo](docs/demo.mp4).
+
 ## Start here
 
 You need **Node.js 22.12+ (or 24+)** and [Ollama](https://ollama.com/download). No paid API key is required.
