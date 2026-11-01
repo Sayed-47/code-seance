@@ -1,0 +1,46 @@
+{
+  "recordedAt": "2026-11-01T05:59:56.315Z",
+  "runtime": "Ollama 0.40.13, CPU",
+  "results": [
+    {
+      "input": {
+        "code": "def add_item(item, items=[]):\n    items.append(item)\n    return items\n\nprint(add_item(\"ghost\"))\nprint(add_item(\"spirit\"))",
+        "language": "Python",
+        "model": "qwen2.5-coder:3b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "The code defines a function `add_item` that appends an item to a list of items. The function uses a default argument `items=[]` to initialize an empty list if none is provided. The function then appends the given item to the list and returns the updated list.",
+        "bugs": [],
+        "fix": "The code is already correct and does not have any bugs. However, it can be improved for clarity and performance by using a mutable default argument. Here's a corrected version of the code:",
+        "fixedCode": "def add_item(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)\n    return items\n\nprint(add_item(\"ghost\"))\nprint(add_item(\"spirit\"))",
+        "demo": false,
+        "meta": {
+          "model": "qwen2.5-coder:3b",
+          "durationMs": 29483,
+          "outputTokens": 160
+        }
+      }
+    },
+    {
+      "input": {
+        "code": "function greet(name) {\n  return `Hello, ${name}!`;\n}\nconsole.log(greet(\"Ghost\"));",
+        "language": "JavaScript",
+        "model": "qwen2.5-coder:3b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "The code defines a function `greet` that takes a `name` parameter and returns a greeting message. It then logs the greeting for the name 'Ghost'.",
+        "bugs": [],
+        "fix": "",
+        "fixedCode": "function greet(name) {\n  return `Hello, ${name}!`;\n}\nconsole.log(greet(\"Ghost\"));",
+        "demo": false,
+        "meta": {
+          "model": "qwen2.5-coder:3b",
+          "durationMs": 5667,
+          "outputTokens": 87
+        }
+      }
+    }
+  ]
+}

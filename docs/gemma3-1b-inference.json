@@ -1,0 +1,46 @@
+{
+  "recordedAt": "2026-11-01T05:57:59.652Z",
+  "runtime": "Ollama 0.40.13, CPU",
+  "results": [
+    {
+      "input": {
+        "code": "def add_item(item, items=[]):\n    items.append(item)\n    return items\n\nprint(add_item(\"ghost\"))\nprint(add_item(\"spirit\"))",
+        "language": "Python",
+        "model": "gemma3:1b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "This Python function takes an item and an optional list of items as input, appends the item to the list, and returns the updated list. It then prints the returned list to the console.\n",
+        "bugs": [],
+        "fix": "The function does not explicitly handle the case where the input list is empty. If the input list is empty, the function will return an empty list. This might not be the desired behavior.  To fix this, the function should return an empty list if the input list is empty.",
+        "fixedCode": "def add_item(item, items=[]):\n    if not items:\n        return []\n    items.append(item)\n    return items\n\nprint(add_item(\"ghost\"))\nprint(add_item(\"spirit\"))",
+        "demo": false,
+        "meta": {
+          "model": "gemma3:1b",
+          "durationMs": 7498,
+          "outputTokens": 174
+        }
+      }
+    },
+    {
+      "input": {
+        "code": "function greet(name) {\n  return `Hello, ${name}!`;\n}\nconsole.log(greet(\"Ghost\"));",
+        "language": "JavaScript",
+        "model": "gemma3:1b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "This JavaScript function takes a name as input and returns a greeting message including the name. It utilizes a template literal to construct the greeting string.",
+        "bugs": [],
+        "fix": "The function should return a string containing the name, not a template literal. The template literal is unnecessary and adds complexity.  The code should simply return the name directly.",
+        "fixedCode": "function greet(name) {\n  return \"Hello, ${name}!\";\n}\nconsole.log(greet(\"Ghost\"));",
+        "demo": false,
+        "meta": {
+          "model": "gemma3:1b",
+          "durationMs": 3749,
+          "outputTokens": 111
+        }
+      }
+    }
+  ]
+}

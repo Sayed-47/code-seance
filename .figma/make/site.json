@@ -1,0 +1,10 @@
+{
+  "description": "Explains code with a local AI model, highlighting its purpose, potential bugs, and suggested fixes for developers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

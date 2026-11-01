@@ -1,0 +1,68 @@
+{
+  "recordedAt": "2026-11-01T06:00:52.460Z",
+  "runtime": "Ollama 0.40.13, CPU",
+  "results": [
+    {
+      "input": {
+        "code": "def add_item(item, items=[]):\n    items.append(item)\n    return items\n\nprint(add_item(\"ghost\"))\nprint(add_item(\"spirit\"))",
+        "language": "Python",
+        "model": "qwen2.5-coder:3b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "The function `add_item` appends an item to a list of items. The list is initialized as an empty list if not provided. The function returns the updated list.",
+        "bugs": [],
+        "fix": "No change needed in fix",
+        "fixedCode": "def add_item(item, items=[]):\n    items.append(item)\n    return items\n\nprint(add_item(\"ghost\"))\nprint(add_item(\"spirit\"))",
+        "demo": false,
+        "meta": {
+          "model": "qwen2.5-coder:3b",
+          "durationMs": 9799,
+          "outputTokens": 90
+        }
+      }
+    },
+    {
+      "input": {
+        "code": "function greet(name) {\n  return `Hello, ${name}!`;\n}\nconsole.log(greet(\"Ghost\"));",
+        "language": "JavaScript",
+        "model": "qwen2.5-coder:3b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "The function `greet` takes a `name` parameter and returns a greeting message with the name included.",
+        "bugs": [],
+        "fix": "No change needed in fix.",
+        "fixedCode": "function greet(name) {\n  return `Hello, ${name}!`;\n}\nconsole.log(greet(\"Ghost\"));",
+        "demo": false,
+        "meta": {
+          "model": "qwen2.5-coder:3b",
+          "durationMs": 4426,
+          "outputTokens": 81
+        }
+      }
+    },
+    {
+      "input": {
+        "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    numbers := []int{1, 2, 3}\n    for i := 0; i <= len(numbers); i++ {\n        fmt.Println(numbers[i])\n    }\n}",
+        "language": "Go",
+        "model": "qwen2.5-coder:3b"
+      },
+      "status": 200,
+      "output": {
+        "summary": "The code attempts to iterate over a slice of integers using a for loop that includes the length of the slice, which will cause an out-of-bounds access.",
+        "bugs": [
+          "Out-of-bounds access in the for loop"
+        ],
+        "fix": "Change the condition in the for loop to `i < len(numbers)` to avoid accessing elements outside the slice.",
+        "fixedCode": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    numbers := []int{1, 2, 3}\n    for i := 0; i < len(numbers); i++ {\n        fmt.Println(numbers[i])\n    }\n}",
+        "demo": false,
+        "meta": {
+          "model": "qwen2.5-coder:3b",
+          "durationMs": 12555,
+          "outputTokens": 150
+        }
+      }
+    }
+  ]
+}
