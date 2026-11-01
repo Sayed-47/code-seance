@@ -1,6 +1,6 @@
 ---
 title: "Code Séance: a local AI second opinion for haunted code"
-published: false
+published: true
 tags: devchallenge, hf26challenge, ai, opensource
 ---
 
@@ -14,17 +14,17 @@ Code Séance gives those little ghosts a place to show themselves. Paste a short
 
 I kept the Halloween theme in the interface: a dark workspace, a floating ghost, an "incantation" editor, and a "revelation" panel. The output itself needs to stay readable. A spooky metaphor should not make a bug harder to understand.
 
+![Code Séance showing a local AI explanation of a Go bounds error](https://raw.githubusercontent.com/Sayed-47/code-seance/main/docs/demo-still.png)
+
 ## Demo
 
-[REPLACE WITH THE PUBLIC LINK TO YOUR UPLOADED docs/demo.mp4 VIDEO]
+[Watch the 57-second local inference walkthrough](https://raw.githubusercontent.com/Sayed-47/code-seance/main/docs/demo.mp4).
 
 The app runs locally. The included 57-second walkthrough shows the actual Go sample running through Ollama, a result labeled **Local AI result**, the suggested fix, and report export. The recorded request took about 38.9 seconds while screen capture and encoding were active. Built-in sample previews are explicitly labeled and do not count as AI inference.
 
-UI designed in Figma Make: [REPLACE WITH YOUR FIGMA MAKE SHARING LINK]
-
 ## Code
 
-[REPLACE WITH THE NEW PUBLIC GITHUB REPOSITORY LINK]
+[Code Séance on GitHub](https://github.com/Sayed-47/code-seance).
 
 The repository includes the application source, local backend, tests, setup instructions, and raw real-inference records. Model weights are downloaded separately.
 
@@ -74,5 +74,3 @@ The ghost I wanted to catch was the bug that survives an otherwise ordinary-look
 ## Credits
 
 The UI was generated and refined in Figma Make. Codex assisted with implementation, testing, and this draft. The project uses React, Vite, Tailwind CSS, Node.js, and Ollama. Model credits and validation details are included in the repository.
-
-[IF YOU WORKED WITH TEAMMATES, ADD THEIR DEV HANDLES HERE. OTHERWISE REMOVE THIS LINE.]
